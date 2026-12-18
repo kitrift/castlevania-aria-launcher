@@ -1,0 +1,11 @@
+PUT_YOUR_GBA_ROM_HERE.txt
+
+Place your legally obtained Castlevania: Aria of Sorrow GBA ROM in this "rom" folder.
+
+Supported images:
+  - A2CE (USA), A2CP (Europe), A2CJ (Japan) dumps;
+  - fan translations and ROM hacks with a "CASTLEVANIA: ARIA OF SORROW" title
+    or the supported file size.
+
+The file name does not matter; the launcher auto-detects the best ROM.
+Only use a ROM you legally own. Do not share or distribute game images.
